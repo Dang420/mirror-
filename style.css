@@ -1,0 +1,6 @@
+/* style.css */
+body { background: #0f0f0f; color: #00ff41; font-family: 'Courier New', monospace; display: flex; justify-content: center; padding-top: 50px; }
+.container { width: 400px; text-align: center; }
+h1 span { color: #fff; font-size: 0.8rem; display: block; }
+.card { background: #1a1a1a; border: 1px solid #333; padding: 20px; border-radius: 8px; margin-bottom: 20px; }
+.log-window { background: #000; height: 200px; border: 1px solid #333; padding: 10px; text-align: left; font-size: 0.7rem; overflow-y: scroll; }
